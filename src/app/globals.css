@@ -1,18 +1,18 @@
 :root {
-  --bg-primary: #ffffff;
-  --bg-secondary: #f8fafc;
-  --bg-glass: rgba(255, 255, 255, 0.7);
-  --bg-card: rgba(255, 255, 255, 0.65);
-  --text-primary: #0f172a;
-  --text-secondary: #334155;
-  --accent-blue: #1d4ed8;
-  --accent-blue-hover: #1e40af;
-  --accent-cyan: #0891b2;
+  --bg-primary: #000000;
+  --bg-secondary: #111111;
+  --bg-glass: rgba(0, 0, 0, 0.7);
+  --bg-card: rgba(17, 17, 17, 0.85);
+  --text-primary: #f8f8f2;
+  --text-secondary: #a3a3a3;
+  --accent-blue: #d4af37;
+  --accent-blue-hover: #eebb4d;
+  --accent-cyan: #ffdf00;
   --accent-gradient: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-cyan) 100%);
-  --border-color: rgba(15, 23, 42, 0.12);
-  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
-  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
-  --shadow-glow: 0 0 20px rgba(29, 78, 216, 0.2);
+  --border-color: rgba(212, 175, 55, 0.2);
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.8), 0 4px 6px -2px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 20px rgba(212, 175, 55, 0.25);
   --radius-md: 0.5rem;
   --radius-lg: 1rem;
   --radius-full: 9999px;
@@ -27,7 +27,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #ffd700, #fffbeb, #ffffff, #fffbeb);
+  background: linear-gradient(135deg, #000000, #111111, #0a0a0a, #111111);
   background-size: 400% 400%;
   animation: gradientShift 15s ease infinite;
   color: var(--text-primary);
@@ -98,7 +98,7 @@ p {
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, #1d4ed8, #0891b2, #1d4ed8);
+  background: linear-gradient(135deg, #d4af37, #ffdf00, #d4af37);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -178,8 +178,8 @@ p {
 }
 
 @keyframes pulseGlow {
-  0%, 100% { box-shadow: 0 0 15px rgba(255, 215, 0, 0.4); }
-  50% { box-shadow: 0 0 25px rgba(255, 215, 0, 0.8); }
+  0%, 100% { box-shadow: 0 0 15px rgba(212, 175, 55, 0.4); }
+  50% { box-shadow: 0 0 25px rgba(212, 175, 55, 0.8); }
 }
 
 @keyframes fadeInLeft {
@@ -235,8 +235,8 @@ p {
   left: 0;
   width: 100%;
   height: 100%;
-  background: radial-gradient(circle at top right, rgba(6, 182, 212, 0.15), transparent 40%),
-              radial-gradient(circle at bottom left, rgba(59, 130, 246, 0.15), transparent 40%);
+  background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.15), transparent 40%),
+              radial-gradient(circle at bottom left, rgba(255, 223, 0, 0.15), transparent 40%);
   pointer-events: none;
   z-index: -1;
 }
